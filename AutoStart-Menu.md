@@ -10,13 +10,17 @@ The typical menu program allows you to load programs from any device, catalogs d
 
 **MENU version 7.39c**
 
-This is the standard 40-column MENU program made available in the late 80s. Source code to the current version is not available though reverse engineering has allowed to minor tweaks and updates.  Disk drives 1-9 and A-Z may be cataloged however, the routine is based on sector IO and will not function with a device such as the TIPI. ROS8.42C and above must be paired with MENU v7.39c or better due to changes in how the character set is derived from ROS.
+This is the standard 40-column MENU program made available in the late 80s.
+
+Source code to the current version is not available though reverse engineering has allowed to minor tweaks and updates.  Disk drives 1-9 and A-Z may be cataloged however, the routine is based on sector IO and will not function with a device such as the TIPI. ROS8.42C and above must be paired with MENU v7.39c or better due to changes in how the character set is derived from ROS.
 
 ***
 
 **9640 MENU**
 
-This is an 80 column variant supporting the V9938 and F18A hardware.  Current versions allow the user to catalog any device including TIPI and hard drive devices.  Menu options files may be chained to create 'limitless' menus. Updates are released periodically and will eventually be sourced in this repository.  The program comes in two parts, MENU and MENV.
+This is an 80 column variant supporting the V9938 and F18A hardware.  
+
+Current versions allow the user to catalog any device including TIPI and hard drive devices.  Menu options files may be chained to create 'limitless' menus. Updates are released periodically and will eventually be sourced in this repository.  The program comes in two parts, MENU and MENV.
 
 ***
 
