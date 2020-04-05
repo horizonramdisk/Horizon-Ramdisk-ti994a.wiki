@@ -3,7 +3,7 @@
 **Software**
 * [CFG](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/CFG)
 * [ROS](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/ROS)
-* [Auto-Menu](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/Auto-Start Menu)
+* [Auto-Menu](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/Auto-Start-Menu)
 * [Geneve](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/Geneve)
 
 **Hardware**
