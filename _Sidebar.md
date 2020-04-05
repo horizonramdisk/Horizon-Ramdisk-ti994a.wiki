@@ -12,7 +12,7 @@
 
 **DSR Routines**
 * [Devices/opcodes](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/Devices-Opcodes)
-* [RAMBO Bank Operator](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/RAMBO)
+* [RAMBO opcodes](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/RAMBO)
 * [CALL Routines](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/Call-Routines)
 
 **Manuals and Documentation**
