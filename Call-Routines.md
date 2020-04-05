@@ -18,6 +18,6 @@ Use these calls with a drive number "x" as specified, e.g., CALL DN.5.6
 
 Each ramdisk CRU may define up to nine user calls via the CFG program.  These calls allow the user to run the specified program via a CALL or running program.  The program must be present on the ramdisk and the custom call set up via CFG for this to work. 
 
-     * CALL MENU - would load and run the MENU program from the ramdisk
+* CALL MENU - would load and run the MENU program from the ramdisk
 
-     * You may run a program via any SAVE, LOAD, DELETE, or OPEN operation by entering the special CALL name.  For example, if you were in TI Writer and wanted to load a disk manager, you could specify the call name instead, e.g., MENU, and ROS would immediately load the program.  
+* You may run a program via any SAVE, LOAD, DELETE, or OPEN operation by entering the special CALL name.  For example, if you were in TI Writer and wanted to load a disk manager, you could specify the call name instead, e.g., MENU, and ROS would immediately load the program.  
