@@ -15,5 +15,5 @@
 * [RAMBO opcodes](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/RAMBO)
 * [CALL Routines](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/Call-Routines)
 
-**Manuals and Documentation**
+**Documentation**
 * TBD
