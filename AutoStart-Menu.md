@@ -1,4 +1,4 @@
-### Menu Overview Placeholder
+### Auto-Start Menu
 
 The Horizon Ramdisk allows you to specify an "auto-start" program which by default is called "MENU".   
 
