@@ -12,7 +12,7 @@ The typical menu program allows you to load programs from any device, catalogs d
 
 This is the standard 40-column MENU program made available in the late 80s.
 
-Source code to the current version is not available though reverse engineering has allowed to minor tweaks and updates.  Disk drives 1-9 and A-Z may be cataloged however, the routine is based on sector IO and will not function with a device such as the TIPI. ROS8.42C and above must be paired with MENU v7.39c or better due to changes in how the character set is derived from ROS.
+Source code to the current version is not available though reverse engineering has allowed for minor tweaks and updates.  Disk drives 1-9 and A-Z may be cataloged however, the routine is based on sector IO and will not function with a device such as the TIPI. ROS8.42C and above must be paired with MENU v7.39c or better due to changes in how the character set is derived from ROS.
 
 ***
 
