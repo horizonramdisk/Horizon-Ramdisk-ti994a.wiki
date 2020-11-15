@@ -1,6 +1,8 @@
-### Developers Guide
+### Software Developers Guide
 
-See Technical Documentation in Code folder. The following excerpt is from the document's introduction: 
+See https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/tree/master/Tech%20Docs
+
+The following excerpt is from the introduction page:
 
 The Horizon RAMDisk(HRD) series cards for the TI-99/4A have both been a favorite of users and long lived in terms of aftermarket production and capability upgrades.  The latest iteration of the HRD series is the HRD4000B and, like the HRD4000, hosts seventeen battery backed Static RAMs (SRAMs), the Phoenix modification, the RAM Block Operator (RAMBO) modification and the optional 32kmemory expansion as integral circuitry on a single board.  Unlike the HRD4000 and its predecessors, it provides access to two swappable (6k/6k) SRAM Device Service Routine (DSR) memory pages in each card mode for DSR software routines.
 
