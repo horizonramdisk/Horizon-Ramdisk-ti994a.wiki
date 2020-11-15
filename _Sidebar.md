@@ -8,7 +8,7 @@
 
 **Hardware**
 * [Schematics-JF](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/Schematic1)
-* [Hardware Operation-DW](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/Operation1)
+* [Developer Guide](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/Operation1)
 
 **DSR Routines**
 * [Devices/opcodes](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/Devices-Opcodes)
