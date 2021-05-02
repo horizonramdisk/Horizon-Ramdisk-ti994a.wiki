@@ -7,3 +7,5 @@ With the release of Geneve OS (MDOS) 7.30, Ramdisk formatting is no longer restr
 GENCFG detects and formats the Horizon Ramdisk as one contiguous "RamHD" hard drive partition, using the same format as the MFM, SCSI, and IDE drives.  Booting from the ramdisk is achieved by creating an optional Disk partition.
 
 See (https://www.9640news.com/mdos/mdos-7-30-released/) for the OS package.
+
+Also see https://atariage.com/forums/topic/315658-geneve-os-development-discussion/#comments for Geneve OS development
