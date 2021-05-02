@@ -2,10 +2,8 @@
 
 The Geneve 9640 computer does not utilize the ROS and CFG programs nor any of the special IO routines or calls. Instead, the Geneve computer's OS manages all ramdisk IO through its common device routines.
 
-The Ramdisk must be formatted with FORM or FORM3MEG and each CRU address is limited to a maximum disk size of 800K or 3.2MB, respectively.  The OS may be loaded from the ramdisk however, there are additional steps required to make this work properly due to cluster allocation deficiencies.
+With the release of Geneve OS (MDOS) 7.30, Ramdisk formatting is no longer restricted to a single 'disk' image. A new utility, GENCFG, has been written to address limitations with previous configuration programs. 
 
-Geneve OS v7.0 provides routines to format and use the ramdisk as one contiguous 'ram drive', formatted to the Myarc hard drive specifications.  It will also allow for OS booting without any additional corrections.
+GENCFG detects and formats the Horizon Ramdisk as one contiguous "RamHD" hard drive, using the same format as the MFM, SCSI, and IDE drives.  Booting from the ramdisk is achieved by creating an optional Disk partition.
 
-_The Geneve OS v7.0 release date is pending resolution of a file IO corruption bug in the low level hard drive routines._
-
-
+See (https://www.9640news.com/mdos/mdos-7-30-released/) for the OS package.
