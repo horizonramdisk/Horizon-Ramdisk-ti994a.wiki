@@ -4,6 +4,6 @@ The Geneve 9640 computer does not utilize the ROS and CFG programs nor any of th
 
 With the release of Geneve OS (MDOS) 7.30, Ramdisk formatting is no longer restricted to a single 'disk' image. A new utility, GENCFG, has been written to address limitations with previous configuration programs. 
 
-GENCFG detects and formats the Horizon Ramdisk as one contiguous "RamHD" hard drive, using the same format as the MFM, SCSI, and IDE drives.  Booting from the ramdisk is achieved by creating an optional Disk partition.
+GENCFG detects and formats the Horizon Ramdisk as one contiguous "RamHD" hard drive partition, using the same format as the MFM, SCSI, and IDE drives.  Booting from the ramdisk is achieved by creating an optional Disk partition.
 
 See (https://www.9640news.com/mdos/mdos-7-30-released/) for the OS package.
