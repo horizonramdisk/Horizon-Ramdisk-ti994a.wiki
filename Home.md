@@ -16,7 +16,7 @@ Hardware iterations include the HRD+, Horizon 2000, 3000, 3000B, 4000, and 4000B
 
 ## Software
 The most recent software enhancements were released 14 March 2020.  See AtariAge 
-[ROS CFG Development](https://atariage.com/forums/topic/222710-horizon-ramdisk-ros-and-cfg-development/) and [Geneve OS](https://atariage.com/forums/topic/315658-geneve-os-development-discussion/) topic.  
+[ROS CFG Development](https://atariage.com/forums/topic/222710-horizon-ramdisk-ros-and-cfg-development/) and [Geneve OS](https://atariage.com/forums/topic/315658-geneve-os-development-discussion/) topics.  
 
 Key components: 
 * [ROS](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/tree/master/ROS) - Ramdisk Operating System, provides the "driver" and associated file management and CALL subprograms
