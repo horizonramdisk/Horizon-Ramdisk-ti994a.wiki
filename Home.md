@@ -16,13 +16,13 @@ Hardware iterations include the HRD+, Horizon 2000, 3000, 3000B, 4000, and 4000B
 
 ## Software
 The most recent software enhancements were released 14 March 2020.  See AtariAge 
-[ROS CFG Development](https://atariage.com/forums/topic/222710-horizon-ramdisk-ros-and-cfg-development/) topic.  
+[ROS CFG Development](https://atariage.com/forums/topic/222710-horizon-ramdisk-ros-and-cfg-development/) and [Geneve OS](https://atariage.com/forums/topic/315658-geneve-os-development-discussion/) topic.  
 
 Key components: 
 * [ROS](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/tree/master/ROS) - Ramdisk Operating System, provides the "driver" and associated file management and CALL subprograms
 * [CFG](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/tree/master/CFG) - Configuration program, loads the ROS into Ramdisk and provides options to format and set up the system
 * MENU - An auto-start menu system
-* GENCFG - Geneve ramdisk formatter with disk and 'ramHD' support; see MDOS 7.30 release (https://www.9640news.com/mdos/mdos-7-30-released/)  Source will be released at a later date.
+* [GenCFG](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/tree/master/GENCFG) - Geneve configuration/formatter with disk and 'ramHD' partition support; see MDOS 7.30 release (https://www.9640news.com/mdos/mdos-7-30-released/) 
 
-Source code for ROS, CFG, and other related programs will be maintained in this repository.
+Source code for ROS, CFG, GenCFG, and related programs will be maintained in this repository.
 
