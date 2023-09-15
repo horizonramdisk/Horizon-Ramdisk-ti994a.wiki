@@ -3,7 +3,7 @@
 The Horizon Ramdisk is a battery-backed RAM-based storage device for the TI-99/4A home computer and the Myarc Geneve 9640 computer.  The original peripheral card was released during the 1980s when slow, 90K floppy disks were the most common storage medium.
 
 ## Hardware
-The next hardware revision, the Horizon Ramdisk 4000B, has been released.  See AtariAge [HRD 4000B](https://atariage.com/forums/topic/294844-hrd-4000b/) topic.
+The next hardware revision, the Horizon Ramdisk 4000B, has been released.  See AtariAge [HRD 4000B](https://forums.atariage.com/topic/294844-hrd-4000b/) topic.
 
 Key features: 
 * 512K x 16 (8MB) single layer populated memory
