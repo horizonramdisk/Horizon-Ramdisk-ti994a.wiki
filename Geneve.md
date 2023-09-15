@@ -8,4 +8,4 @@ GENCFG detects and formats the Horizon Ramdisk as one contiguous "RamHD" hard dr
 
 MDOS 7.40 was released May 2023.  https://forums.atariage.com/topic/351079-mdos-version-740-and-utilities-released/
 
-For OS development, see https://atariage.com/forums/topic/315658-geneve-os-development-discussion/
+For OS development, see https://forums.atariage.com/topic/315658-geneve-os-development-discussion/
