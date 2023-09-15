@@ -22,7 +22,7 @@ Key components:
 * [ROS](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/tree/master/ROS) - Ramdisk Operating System, provides the "driver" and associated file management and CALL subprograms
 * [CFG](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/tree/master/CFG) - Configuration program, loads the ROS into Ramdisk and provides options to format and set up the system
 * MENU - An auto-start menu system
-* [GenCFG](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/tree/master/GENCFG) - Geneve configuration/formatter with disk and 'ramHD' partition support; see MDOS 7.30 release (https://www.9640news.com/mdos/mdos-7-30-released/) 
+* [GenCFG](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/tree/master/GENCFG) - Geneve configuration/formatter with disk and 'ramHD' partition support
 
 Source code for ROS, CFG, GenCFG, and related programs will be maintained in this repository.
 
