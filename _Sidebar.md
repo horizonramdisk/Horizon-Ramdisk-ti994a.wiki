@@ -8,7 +8,7 @@
 
 **Hardware**
 * [Hardware and Construction](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/Hardware)
-* [Developer Guide](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/Software-Developers-Guide)
+* [Software Developer Guide](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/Software-Developers-Guide)
 
 **DSR Routines**
 * [Devices/opcodes](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/Devices-Opcodes)
