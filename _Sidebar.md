@@ -1,13 +1,13 @@
 [Home-Overview](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/)
 
 **Software Quick Start**
-* [CFG](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/CFG)
-* [ROS](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/ROS)
+* [CFG-Configuration tool](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/CFG)
+* [ROS-Ramdisk Operating System](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/ROS)
 * [Auto-Menu](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/AutoStart-Menu)
-* [Geneve / GENCFG](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/Geneve)
+* [Geneve / GENCFG tool](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/Geneve)
 
 **Hardware**
-* [Hardware and Construction](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/Hardware)
+* [Construction manual and schematics](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/Hardware)
 * [Software Developer Guide](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/Software-Developers-Guide)
 
 **DSR Routines**
