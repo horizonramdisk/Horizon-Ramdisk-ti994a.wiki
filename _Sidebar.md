@@ -7,8 +7,8 @@
 * [Geneve / GENCFG tool](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/Geneve)
 
 **Hardware**
-* [Construction manual and schematics](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/Hardware)
-* [Software Developer Guide](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/Software-Developers-Guide)
+* [Construction manual and schematic](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/Hardware)
+* [Software Developer's Guide](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/Software-Developers-Guide)
 
 **DSR Routines**
 * [Devices/opcodes](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/Devices-Opcodes)
