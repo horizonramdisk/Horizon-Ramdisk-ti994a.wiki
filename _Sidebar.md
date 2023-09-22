@@ -1,6 +1,6 @@
 [Home-Overview](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/)
 
-**Software**
+**Software Quick Start**
 * [CFG](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/CFG)
 * [ROS](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/ROS)
 * [Auto-Menu](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/AutoStart-Menu)
