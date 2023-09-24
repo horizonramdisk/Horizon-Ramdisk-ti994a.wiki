@@ -6,7 +6,7 @@ The Horizon Ramdisk OS (ROS) supports the standard file IO routines as defined b
 
 The Horizon Ramdisk uses the standard "DSKx." device name where "x" is the unique drive number.  The drive number (also referred to as unit number, see level 2) is defined by the CFG program during the formatting step.  Valid device numbers range from 5-9 and A-Z, though some programs do not recognize the latter. 
 
-
+**Exercise caution if your ramdisk uses a DSKx number that is the same as that used by another device.  Disk managers and similar software may access the wrong device. This is most likely to happen with the TIPI and Myarc HFDC cards.**
 
 ***
 
@@ -56,6 +56,7 @@ CALL Files and related level 2 opcode \>16 are not supported. ROS provides for 1
 
 **Buffer and PAB memory usage**
 
-In assembly, you can specify what kind of memory ROS will use as the data buffer for reading and writing of records and files.  The control bit for this mode is bit 1 of the opcode byte in the PAB.  If the bit is set (1), the buffer specified in bytes 2 and 3 of the PAB point to a CPU RAM location; if the bit is reset (0), the buffer points to VDP ram.  VDP RAM is the default and most commonly used location.  
+By default convention, file buffers are located in VDP RAM.  With the Horizon Ramdisk, you may specify a CPU RAM location for the buffer. To do so, set bit 1 of the opcode byte, e.g., >45 specifies a CPU buffer and the LOAD opcode. 
 
-IMPORTANT: ROS only allows the file buffer to reside in RAM.  In addition to the buffer, the Myarc FDC, HFDC, SCSI card, and IDE cards allow the PAB to reside in CPU RAM.
+* The file buffer may be located in VDP RAM or CPU RAM, based on the opcode control bit.  
+* The PAB must always reside in VDP RAM; ROS does not support a PAB in CPU RAM.
