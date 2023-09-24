@@ -91,6 +91,7 @@ In MENU 7.39, replace  0201 5808 [li r1,5808]  with  c060 5804  [mov @5804,r1]
 * Corrected RAMBO allocation calculations and page limits
 * Increased buffer capacity for ROS LOOAD process
 * Enforce ROS size 8192 due to TI Floppy Controller LOAD opcode error
+* Detect Classic99 and Geneve (because we can!)
 
 
 
