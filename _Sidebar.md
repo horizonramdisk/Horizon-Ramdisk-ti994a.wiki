@@ -5,6 +5,7 @@
 * [ROS-Ramdisk Operating System](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/ROS)
 * [Auto-Menu](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/AutoStart-Menu)
 * [Geneve / GENCFG tool](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/Geneve)
+* [Software Change Log](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/SoftChangeLong)
 
 **Hardware**
 * [Construction manual and schematic](https://github.com/horizonramdisk/Horizon-Ramdisk-ti994a/wiki/Hardware)
