@@ -66,3 +66,31 @@ You may save the loaded ROS to disk for later restoration.  The only 'merit' to 
 
 _**See the Horizon Operating Manual for more detailed explanations for the CFG program options **_
 
+***
+## Enhancement Log:
+*** 
+
+#### 8.43 (TBD)
+* Corrected inadverent enabling of CRU >1600 when Geneve detected
+* Updated all "$" labels to "_" for xas99 compatibility
+* Transparent color inhibited. Same fore/back color inhibited.
+* Rewrite SAMS detection routine; previous routine crashed CFG if the memory map was not the powerup default. New routine is non-destructive. 
+
+#### CFG 8.42 (3.14.2020)
+Changes implemented starting with version 8.32 released 29 February 2012.
+* Reconciled source code to 8.14F release as a starting point for modifications (2012)
+* Warnings and confirmations prior to executing the Format and Delete actions
+* Embedded CRC check and validation
+* Enhanced device detection to include additional devices such as the TIPI peripheral and Classic99 emulation.
+* Save and restore user-defined CALLS, colors, and powerup on/off flag during the ROS load process.  
+* Corrected FONT loader hard-coded address. MENU modification required.
+In MENU 7.39, replace  0201 5808 [li r1,5808]  with  c060 5804  [mov @5804,r1] 
+* Added GPIB IEEE-488, Myarc Personality Card, Thermal printer
+* Added TIPI, HSGPL, AVPC, Speech, EVPC, BwG, GRAM 1.1, Corcomp Memory, Foundation
+* Clear status register and V9938 registers
+* Corrected RAMBO allocation calculations and page limits
+* Increased buffer capacity for ROS LOOAD process
+* Enforce ROS size 8192 due to TI Floppy Controller LOAD opcode error
+
+
+
