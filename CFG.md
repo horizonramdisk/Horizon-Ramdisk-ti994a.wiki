@@ -43,9 +43,11 @@ Edit the special calls, colors, and powerup associated the selected ramdisk/CRU.
 
 The maximum disk size is 3200 sectors (800K).  Up to 10 ramdisks may be formatted using numbers 1-9 and letters A-Z.  
 
-* It is recommended that you format your first ramdisk as "5" to avoid conflicts with floppy controller devices.  
+* It is recommended that you format your first ramdisk as "5" to avoid conflicts with floppy controller devices. (If you use a ramdisk with a TIPI card, there are additional caveats for file management operations.)
 
 * If you attempt to reformat or delete an existing ramdisk, you will be prompted to confirm the action.  
+
+* The ramdisk is ready for use - no need to format via a separate disk manager
 
 Once all drives are formatted you may return to the configuration screen by pressing FCTN-9.  
 
