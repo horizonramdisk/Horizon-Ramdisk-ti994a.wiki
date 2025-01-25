@@ -4,8 +4,9 @@ ROS is the main control program / device driver for your Horizon Ramdisk hardwar
 
 The current ROS feature set includes:
 
-* Up to ten distinct ramdisk drives per CRU address.
-* Maximum ramdisk drive capacity of 800K (3200 sectors).
+* Up to ten distinct ramdisk drives per CRU address
+* Maximum ramdisk drive capacity of 800K (3200 sectors)
+* 127 files per ramdisk (/4a disk controller standard)
 * Standard floppy disk controller IO compatibility
 * Up to 16 concurrently open files
 * Special CALL functionality via BASIC and disk operations
@@ -21,13 +22,13 @@ See Horizon User Operating Manual for more details
 ## Enhancement Log:
 *** 
 
-#### v8.43 (TBD)
+#### v8.43 (release TBD)
 * Resolve PCODE issue by using direct linkage to sector read/write opcode >10
 * Replaced label "$" character with "_" for later xdt compatibility.
 * Note: opcode >0b is VERY specific to stock XB. See memory and GROM addresses.
 * 
 
-#### v8.42d (3.14.2020)
+#### v8.42c (3.14.2020)
 Changes implemented starting with version 8.32 released 29 February 2012.
 
 * Reconciled source code to 8.14F release
