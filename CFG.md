@@ -49,6 +49,10 @@ The maximum disk size is 3200 sectors (800K).  Up to 10 ramdisks may be formatte
 
 * The ramdisk is ready for use - no need to format via a separate disk manager
 
+* Disks may be deleted or reformatted from this screen. 
+
+* WARNING: Removing a disk from the middle of the list forces a reset of all drives.
+
 Once all drives are formatted you may return to the configuration screen by pressing FCTN-9.  
 
 ### **(U)ser DSR**
