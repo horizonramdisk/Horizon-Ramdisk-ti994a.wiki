@@ -72,14 +72,15 @@ _**See the Horizon Operating Manual for more detailed explanations for the CFG p
 ## Enhancement Log:
 *** 
 
-#### 8.43 (TBD)
+#### 8.42f (25 January 2025)
 * Corrected inadverent enabling of CRU >1600 when Geneve detected
 * Updated all "$" labels to "_" for xas99 compatibility
 * Transparent color inhibited. Same fore/back color inhibited.
-* Rewrite SAMS detection routine; previous routine crashed CFG if the memory map was not the powerup default. New routine is non-destructive. 
+* Rewrote SAMS detection with non-destructive routine. Previous routine crashed CFG if the memory map was not the powerup default.
+* RAMBO available RAM calculation and memory map routine have been corrected. Older versions of CFG improperly calculate available RAMBO space, and generate a flawed pagelist which can lead to disk corruption.  RAMBO users should not use earlier 8.3x or 8.4x versions.
 
 #### CFG 8.42 (3.14.2020)
-Changes implemented starting with version 8.32 released 29 February 2012.
+High level review of changes, starting with version 8.32 released 29 February 2012.
 * Reconciled source code to 8.14F release as a starting point for modifications (2012)
 * Warnings and confirmations prior to executing the Format and Delete actions
 * Embedded CRC check and validation
